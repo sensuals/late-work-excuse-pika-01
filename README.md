@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61/sensuals/late-work-excuse-pika-01/rank.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61)
 [![reward](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61/sensuals/late-work-excuse-pika-01/reward.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61)
 
-An App Store listing for Alibi, the late-to-work excuse app that remembers every story you have told. Bounty: https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61
+An App Store listing for Second Sentence, the app that writes the follow-up line after a late-to-work excuse. Bounty: https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61
 
 ## Run it
 
