@@ -22,6 +22,9 @@ FEATURES = [
 ]
 
 CLOSE = "Download Second Sentence and survive 'and then what?'"
+
+# A bullet, not a hyphen: the listing is read on a phone, where the
+# three features need to separate at a glance.
 BULLET = "\u2022"
 
 
